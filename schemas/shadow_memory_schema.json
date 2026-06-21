@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "properties": {
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "selected": { "type": "string" },
+    "selection_delta": {
+      "type": "object",
+      "properties": {
+     "score_diff": {
+  "type": "object",
+  "additionalProperties": { "type": "number" }
+          }
+      }
+    },
+    "decision_margin": {
+      "type": "object",
+      "properties": {
+        "top1_vs_top2": { "type": "number" },
+        "top1_vs_avg": { "type": "number" }
+      }
+    },
+    "baseline_anchor": { "type": ["null"] },
+    "feature_vector": { "type": "object" },
+    "loser_analysis": { "type": "array" },
+    "timestamp": { "type": "string", "format": "date-time" }
+  },
+  "required": ["candidates", "selected", "timestamp"]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "date": { "type": "string", "format": "date-time" },
+    "experimentId": { "type": "string" },
+    "title": { "type": "string" },
+    "score": { "type": "number", "description": "experiment score" },
+    "cid": { "type": "string" },
+    "txHash": { "type": "string" },
+    "success": { "type": "boolean" }
+  },
+  "required": ["date", "experimentId", "score", "cid", "success"]
+}
